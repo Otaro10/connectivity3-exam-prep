@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE CONNECTIVITY EXAM — Connectivity 3 英文段考總複習專刊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700;900&family=Noto+Serif+TC:wght@500;600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- Tier 1: Minimal Press Utility Bar -->
+  <div class="press-utility-bar">
+    <div class="press-utility-inner">
+      <div class="utility-progress">
+        <span class="utility-label">複習進度</span>
+        <div class="utility-track" aria-hidden="true">
+          <div class="utility-fill" id="progress-fill" style="width: 0%;"></div>
+        </div>
+        <span class="tabular utility-pct" id="progress-text">0%</span>
+        <span class="utility-sep" aria-hidden="true">·</span>
+        <span class="utility-meta tabular" id="utility-vocab-meta">已熟記 0/180</span>
+      </div>
+
+      <div class="utility-actions">
+        <button class="utility-btn" id="search-trigger" type="button" aria-label="搜尋單字、文法或課文內容">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="utility-btn-label">搜尋</span>
+          <kbd class="kbd-hint">Ctrl+K</kbd>
+        </button>
+        <button class="utility-btn" id="tts-rate-btn" type="button" title="切換英文朗讀語速">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+          <span class="tabular" id="tts-rate-label">1.0x</span>
+        </button>
+        <button class="utility-btn" id="theme-toggle" type="button" aria-label="切換夜間油墨模式" title="切換日刊／夜讀模式">
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="utility-btn-label" id="theme-label">夜讀</span>
+        </button>
+        <button class="utility-btn" id="btn-export-data" type="button">匯出進度</button>
+        <button class="utility-btn is-danger" id="btn-reset-data" type="button">重設</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tier 2: British Broadsheet Masthead -->
+  <header class="press-masthead">
+    <div class="press-masthead-inner">
+      <div class="masthead-rule-top" aria-hidden="true"></div>
+      <div class="masthead-title-row">
+        <a href="#overview" class="masthead-brand" id="masthead-home-link">THE CONNECTIVITY EXAM</a>
+      </div>
+      <div class="masthead-edition-bar">
+        <span>CONNECTIVITY 3</span>
+        <span aria-hidden="true">·</span>
+        <span>UNITS 3–5</span>
+        <span aria-hidden="true">·</span>
+        <span>TED NORTH POLE</span>
+        <span aria-hidden="true">·</span>
+        <span>BBC 6 MINUTE ENGLISH</span>
+        <span aria-hidden="true">·</span>
+        <span>A / B VERSION EDITION</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Tier 3: Sticky Horizontal Press Desk Navigation -->
+  <div class="desk-nav-wrap">
+    <nav class="desk-nav" id="desk-nav" aria-label="報刊版面分欄導覽">
+      <button class="desk-tab active" type="button" data-route="overview">頭版總覽</button>
+      <button class="desk-tab" type="button" data-route="vocab">字彙索引 <span class="desk-count tabular" id="nav-vocab-count">0/180</span></button>
+      <button class="desk-tab" type="button" data-route="grammar">文法編輯室</button>
+      <button class="desk-tab" type="button" data-route="reading">專題精讀 &amp; BBC</button>
+      <button class="desk-tab" type="button" data-route="ted">北極特輯</button>
+      <button class="desk-tab" type="button" data-route="lang">情境對話</button>
+      <button class="desk-tab" type="button" data-route="speaking">口說論壇</button>
+      <button class="desk-tab" type="button" data-route="listening">聽力廣播</button>
+      <button class="desk-tab" type="button" data-route="mock">A/B 模擬試卷</button>
+    </nav>
+  </div>
+
+  <!-- Global Search Inline Drawer -->
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="search-panel-inner">
+      <div class="search-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="global-search-input" placeholder="檢索單字、中文釋義、文法頁碼（如 p.42）、BBC 或 TED 逐字稿…" autocomplete="off">
+        <button class="icon-btn" id="search-close-btn" type="button" aria-label="關閉搜尋">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="search-results" id="global-search-results">
+        <div class="search-empty">輸入關鍵字即可跨版面即時檢索</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Dynamic Edition Content -->
+  <main class="edition-main" id="main-content" tabindex="-1"></main>
+
+  <footer class="press-footer">
+    <div class="press-footer-inner">
+      <span>THE CONNECTIVITY EXAM · 段考總複習專刊（離線本機儲存）</span>
+      <span>Connectivity 3 U3–U5 · TED HALd9FY5-VQ · BBC ep-261105</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
